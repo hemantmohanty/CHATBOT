@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ChatBot</title>
+
+  <!-- Change the CSS file here to switch themes:
+       dark.css   → Dark Mode (purple & black)
+       ocean.css  → Ocean Blue
+       nature.css → Nature Green
+       bold.css   → Bold Red & Orange
+  -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+ 
+</head>
+<body>
+
+<div class="chat-container">
+
+  <div class="chat-header">
+    <div class="avatar">🤖</div>
+    <div>
+      <h2>AI HEMANT</h2>
+      <p><span class="status-dot"></span>Online</p>
+    </div>
+  </div>
+
+  <div class="chat-messages" id="chatMessages">
+    <div class="message bot">
+      <div class="bot-icon">🤖</div>
+      <div>
+        <div class="message-bubble">Hi there! 👋 How can I help you today?</div>
+        <div class="message-time">Just now</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="typing" id="typingIndicator">
+    <div class="bot-icon">🤖</div>
+    <div class="typing-bubble">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <div class="chat-input">
+    <input type="text" id="userInput" placeholder="Type a message..." autocomplete="off"/>
+    <button onclick="sendMessage()">➤</button>
+  </div>
+
+</div>
+ <script src="{{url_for('static', filename='js/script.js')}}" ></script>
+</body>
+</html>
