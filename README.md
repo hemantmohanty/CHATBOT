@@ -143,16 +143,10 @@ Pull requests are welcome! For major changes, please open an issue first.
 
 ---
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
 ## 👨‍💻 Author
 
 Made with ❤️ by **Your Name**  
-🔗 [LinkedIn](https://linkedin.com/in/your-profile) • [GitHub](https://github.com/your-username)
+🔗 [LinkedIn](https://linkedin.com/in/hemantmohanty) • [GitHub](https://github.com/hemantmohanty)
 ```
 
 ---
